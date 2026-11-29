@@ -1,50 +1,20 @@
 [
   {
-    "location": "ODYSSEY | CINEMA",
-    "title": "Orbiting a Black Hole",
-    "author": "NASA/JPL-Caltech/R. Hurt (IPAC)",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014619/2-Orbiting_a_black_hole-HD.mp4",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014619/2-Orbiting_a_black_hole-4K.mp4"
-  },
-  {
-    "location": "ODYSSEY | CINEMA",
-    "title": "Beyond the Accretion Disk",
-    "author": "NASA/JPL-Caltech/R. Hurt (IPAC)",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014619/3-Pulling_back_from_a_black_hole-HD.mp4",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a010000/a014600/a014619/3-Pulling_back_from_a_black_hole-4K.mp4"
-  },
-  {
-    "location": "ODYSSEY | MONUMENT",
-    "title": "Lunar Turntable",
-    "author": "NASA Scientific Visualization Studio / Ernie Wright",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005319/moon_turntable_1080p30.mp4",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a000000/a005300/a005319/moon_turntable_2160p30.mp4"
-  },
-  {
-    "location": "ODYSSEY | MONUMENT | CINEMA",
-    "title": "Earthrise",
-    "author": "NASA Scientific Visualization Studio / Ernie Wright",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/earthrise_1080p30.mp4",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/earthrise_2160p30.mp4"
-  },
-  {
-    "location": "ODYSSEY | GALLERY",
-    "title": "Flying Through Galaxies",
-    "author": "NASA's Goddard Space Flight Center/Conceptual Image Lab",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014950/14950_Galaxies_FlyThrough_1080.mp4",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a010000/a014900/a014950/14950_Galaxies_FlyThrough_4k.mp4"
-  },
-  {
-    "location": "ODYSSEY | GALLERY",
-    "title": "Flight into the Bubble Nebula",
-    "author": "NASA, ESA, F. Summers, G. Bacon, Z. Levay, L. Frattare (Viz 3D Team, STScI)",
-    "url_1080p": "https://svs.gsfc.nasa.gov/vis/a030000/a030700/a030782/bubble_fly-b-1920x1080.m4v",
-    "url_4k": "https://svs.gsfc.nasa.gov/vis/a030000/a030700/a030782/bubble_fly-b-3840x2160p30.mp4"
-  },
-  {
     "location": "TOKYO | ZEN | MONUMENT",
     "title": "Mount Fuji at Sunset",
     "author": "The Nature Box — CC BY-SA 4.0",
     "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mount_Fuji_at_sunset_%28timelapse%29.webm"
+  },
+  {
+    "location": "TOKYO | FORM",
+    "title": "Tokyo Station from Above",
+    "author": "Nesnad / Wikimedia Commons — CC BY-SA 4.0",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tokyo_station_-_fromabove-2017-12-12.webm"
+  },
+  {
+    "location": "TOKYO | CINEMA",
+    "title": "Shibuya Crossing",
+    "author": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shibuya_Crossing%2C_Tokyo%2C_Japan_%28video%29.webm"
   }
 ]
