@@ -62,3 +62,12 @@ Removed from all active feeds because catalogue duration is below 60 seconds (so
 - Mam Tor — Cloud Inversion: 34.7 seconds.
 - Iceland — Litli-Hrútur Eruption: 23.8 seconds.
 Existing Aerial Community and original Japanese entries have no duration in the retrieved catalogues; their duration remains unverified.
+
+## OCEAN additions
+
+Original source media linked without alteration. Duration and resolution from source metadata; playback not independently verified.
+- **Black Sea — Storm Waves** — Евгений / Wikimedia Commons; 64.2s; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [source](https://commons.wikimedia.org/wiki/File:%D0%A8%D1%82%D0%BE%D1%80%D0%BC_%D0%BD%D0%B0_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC_%D0%BC%D0%BE%D1%80%D0%B5_Storm_on_the_Black_Sea..webm).
+- **Oregon — Ocean Odyssey** — EagleView 🦅 / Wikimedia Commons; 96.3s; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [source](https://commons.wikimedia.org/wiki/File:Oregon_Coast_Odyssey-_FPV_Drone_Captures_Stunning_Ocean_Views.webm).
+- **Madeira — Underwater Reserve** — Victor Marafona; 109s; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); [source](https://commons.wikimedia.org/wiki/File:Madeira_Garajau.webm).
+- **Red Sea — Drifting Jellyfish** — Kora27; 72s; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Quallen_im_Roten_Meer_DSCF1963.webm).
+- **Red Sea — Coral Reef** — Kora27; 138s; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Unterwasserwelt%2C_Korallenriff_im_Roten_Meer_DSCF1654.webm).
