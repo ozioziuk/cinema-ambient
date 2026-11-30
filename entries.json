@@ -1,16 +1,6 @@
 {
   "assets": [
     {
-      "id": "cinema-ambient-001",
-      "accessibilityLabel": "TOKYO | ZEN | MONUMENT",
-      "title": "Mount Fuji at Sunset",
-      "type": "aerial",
-      "url-1080-SDR": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mount_Fuji_at_sunset_%28timelapse%29.webm",
-      "pointsOfInterest": {
-        "0": "Mount Fuji at Sunset — The Nature Box — CC BY-SA 4.0"
-      }
-    },
-    {
       "id": "cinema-ambient-002",
       "accessibilityLabel": "TOKYO | FORM",
       "title": "Tokyo Station from Above",
@@ -193,36 +183,6 @@
       "url-4K-SDR": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_lone-ranch-beach_00015.4k-sdr.mov",
       "pointsOfInterest": {
         "0": "Oregon — Coastal Sea Stacks — Joshua Michaels & Hal Bergman — Aerial Community"
-      }
-    },
-    {
-      "id": "cinema-ambient-027",
-      "accessibilityLabel": "TOKYO | FORM",
-      "title": "Osaka — Abeno Harukas",
-      "type": "aerial",
-      "url-4K-SDR": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Abeno_Harukas%2C_Osaka%2C_Japan.webm",
-      "pointsOfInterest": {
-        "0": "Osaka — Abeno Harukas — darwinfish105 / Wikimedia Commons"
-      }
-    },
-    {
-      "id": "cinema-ambient-028",
-      "accessibilityLabel": "TOKYO | FORM",
-      "title": "Osaka — Sakishima Skyline",
-      "type": "aerial",
-      "url-4K-SDR": "https://upload.wikimedia.org/wikipedia/commons/8/82/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Osaka_Prefectural_Government_Sakishima_Building%2C_Osaka%2C_Japan.webm",
-      "pointsOfInterest": {
-        "0": "Osaka — Sakishima Skyline — darwinfish105 / Wikimedia Commons"
-      }
-    },
-    {
-      "id": "cinema-ambient-029",
-      "accessibilityLabel": "TOKYO | FORM",
-      "title": "Osaka — Umeda Sky Building",
-      "type": "aerial",
-      "url-4K-SDR": "https://upload.wikimedia.org/wikipedia/commons/3/37/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Umeda_Sky_Building%2C_Osaka%2C_Japan.webm",
-      "pointsOfInterest": {
-        "0": "Osaka — Umeda Sky Building — darwinfish105 / Wikimedia Commons"
       }
     },
     {
