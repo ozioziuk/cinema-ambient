@@ -226,16 +226,6 @@
       }
     },
     {
-      "id": "cinema-ambient-033",
-      "accessibilityLabel": "TOKYO | ZEN",
-      "title": "Okinawa — Haneji Inland Sea",
-      "type": "aerial",
-      "url-4K-SDR": "https://upload.wikimedia.org/wikipedia/commons/4/44/Drone_flyover_video_of_the_Haneji_Inland_Sea%2C_Okinawa_Prefecture.webm",
-      "pointsOfInterest": {
-        "0": "Okinawa — Haneji Inland Sea — Benlisquare / Wikimedia Commons"
-      }
-    },
-    {
       "id": "cinema-ambient-034",
       "accessibilityLabel": "NOIR | FORM",
       "title": "Sydney — Rain over the Harbour",
