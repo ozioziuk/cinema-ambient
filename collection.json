@@ -1,11 +1,5 @@
 [
   {
-    "location": "TOKYO | ZEN | MONUMENT",
-    "title": "Mount Fuji at Sunset",
-    "author": "The Nature Box — CC BY-SA 4.0",
-    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mount_Fuji_at_sunset_%28timelapse%29.webm"
-  },
-  {
     "location": "TOKYO | FORM",
     "title": "Tokyo Station from Above",
     "author": "Nesnad / Wikimedia Commons — CC BY-SA 4.0",
@@ -121,24 +115,6 @@
     "author": "Joshua Michaels & Hal Bergman — Aerial Community",
     "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_oregon_lone-ranch-beach_00015.1080-h264.mov",
     "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_lone-ranch-beach_00015.4k-sdr.mov"
-  },
-  {
-    "location": "TOKYO | FORM",
-    "title": "Osaka — Abeno Harukas",
-    "author": "darwinfish105 / Wikimedia Commons",
-    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Abeno_Harukas%2C_Osaka%2C_Japan.webm"
-  },
-  {
-    "location": "TOKYO | FORM",
-    "title": "Osaka — Sakishima Skyline",
-    "author": "darwinfish105 / Wikimedia Commons",
-    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/8/82/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Osaka_Prefectural_Government_Sakishima_Building%2C_Osaka%2C_Japan.webm"
-  },
-  {
-    "location": "TOKYO | FORM",
-    "title": "Osaka — Umeda Sky Building",
-    "author": "darwinfish105 / Wikimedia Commons",
-    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/3/37/Time-lapse_and_tilt-shift_views_of_Osaka_from_the_observation_deck_of_Umeda_Sky_Building%2C_Osaka%2C_Japan.webm"
   },
   {
     "location": "NOIR | FORM",
