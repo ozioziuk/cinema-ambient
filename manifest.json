@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "name": "CINEMA Ambient",
+      "description": "Curated terrestrial video wallpapers and motion art",
+      "scenes": [
+        "landscape"
+      ],
+      "manifestUrl": "https://raw.githubusercontent.com/ozioziuk/cinema-ambient/main/entries.json",
+      "license": "https://github.com/ozioziuk/cinema-ambient/blob/main/sources/licensing.md",
+      "more": "https://github.com/ozioziuk/cinema-ambient",
+      "local": false,
+      "cacheable": true
+    }
+  ]
+}
