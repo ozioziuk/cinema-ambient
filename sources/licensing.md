@@ -71,3 +71,7 @@ Original source media linked without alteration. Duration and resolution from so
 - **Madeira — Underwater Reserve** — Victor Marafona; 109s; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); [source](https://commons.wikimedia.org/wiki/File:Madeira_Garajau.webm).
 - **Red Sea — Drifting Jellyfish** — Kora27; 72s; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Quallen_im_Roten_Meer_DSCF1963.webm).
 - **Red Sea — Coral Reef** — Kora27; 138s; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [source](https://commons.wikimedia.org/wiki/File:Unterwasserwelt%2C_Korallenriff_im_Roten_Meer_DSCF1654.webm).
+
+## User exclusions
+
+- Okinawa — Haneji Inland Sea: removed from all active feeds at user's request after matching the screenshot to the likely playlist entry. Attribution retained for historical traceability. Do not re-add automatically.
