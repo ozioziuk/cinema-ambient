@@ -1,5 +1,5 @@
 # CINEMA Ambient Library
 
-Video only: genuine moving footage, CGI or motion art. No still images or animated photographs. Prefer 4K SDR, stable direct media links, landscape composition and slow movement. Publish only sources with appropriate reuse and playback rights; record attribution and licence before inclusion. Test each feed on Overflight before expanding it.
+Use real filmed moving footage only, including time-lapse and slow-motion cinematography of real scenes. No procedural animation, CGI wallpaper loops, cartoon-style animation, still images, animated photographs, parallax effects, space or astronomy. Prioritise Japan, cinematic scenes, ambient architecture, urban noir and tranquil environments. Prefer genuine cinematography over generic stock footage; do not fill quotas with unrelated footage.
 
-Creative direction: prioritise Japan, cinematic scenes, ambient architecture, urban noir and tranquil filmed environments. Exclude space, astronomical animations, still images and animated photographs. Prefer genuine cinematography to generic stock clips; do not fill quotas with unrelated footage.
+Prefer 4K SDR, stable direct video links, landscape composition and slow movement. Publish only appropriate source references with creator attribution and licence information. Keep Overflight collection.json, Aerial Views entries.json, screensaver.csv and aerial-videos.csv synchronised, filtering unsupported formats from CSV. No repeated pilot testing required; distinguish source metadata from verified playback.
