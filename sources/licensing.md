@@ -75,3 +75,8 @@ Original source media linked without alteration. Duration and resolution from so
 ## User exclusions
 
 - Okinawa — Haneji Inland Sea: removed from all active feeds at user's request after matching the screenshot to the likely playlist entry. Attribution retained for historical traceability. Do not re-add automatically.
+
+## Camera-motion review
+
+- Oregon — Ocean Odyssey: excluded because the original source explicitly identifies FPV flight or hyperlapse; do not re-add automatically.
+Other camera speeds have not been independently measured or visually reviewed.
