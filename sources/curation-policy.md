@@ -9,3 +9,5 @@ Duration: minimum 60 seconds per individual video; prefer 2–5 minutes or longe
 OCEAN: real underwater cinematography, coral reefs, marine life, dramatic ocean waves and stormy coastlines. Apply the same minimum 60-second duration and resolution preferences.
 
 Camera motion: favour locked-off shots, slow tracking, gentle pans and stable, unhurried aerial glides. Exclude FPV action flights, rapid fly-throughs, aggressive banking, speed ramps, hyperlapses and hectic editing. Do not assume normal drone footage or time-lapse is unsuitable solely from its title; judge camera motion and pacing when evidence is available. Dramatic waves and natural subject motion remain welcome.
+
+Japanese footage: exclude time-lapse and tilt-shift sequences; prefer real-time, gently moving or stationary cinematography. Do not re-add the four Japanese time-lapses removed at user request.
