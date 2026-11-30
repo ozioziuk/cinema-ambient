@@ -80,3 +80,11 @@ Original source media linked without alteration. Duration and resolution from so
 
 - Oregon — Ocean Odyssey: excluded because the original source explicitly identifies FPV flight or hyperlapse; do not re-add automatically.
 Other camera speeds have not been independently measured or visually reviewed.
+
+## Japanese time-lapse exclusions
+
+Removed all explicitly labelled Japanese time-lapse entries because the user identified an unwanted Japanese time-lapse without specifying which one. Do not re-add automatically. Historical attribution retained.
+- Mount Fuji at Sunset
+- Osaka — Abeno Harukas
+- Osaka — Sakishima Skyline
+- Osaka — Umeda Sky Building
