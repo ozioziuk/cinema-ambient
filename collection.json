@@ -16,5 +16,110 @@
     "title": "Shibuya Crossing",
     "author": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0",
     "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shibuya_Crossing%2C_Tokyo%2C_Japan_%28video%29.webm"
+  },
+  {
+    "location": "FORM | NOIR | CINEMA",
+    "title": "Brickell — Glass Towers at Sunset",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_florida_miami_brickell_sunset_00036.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_florida_miami_brickell_sunset_00036.4k-sdr.mov"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Las Vegas — Neon Dusk",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_nevada_lasvegas_northstrip_021.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_nevada_lasvegas_northstrip_021.4k-sdr.mov"
+  },
+  {
+    "location": "CINEMA | NOIR",
+    "title": "San Francisco — Fog over Twin Peaks",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_sanfrancisco_castro_005.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_sanfrancisco_castro_005.4k-sdr.mov"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Austin — Evening Lights",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_texas_austin_oct2019_evening_00085.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_texas_austin_oct2019_evening_00085.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | CINEMA",
+    "title": "Portland — Golden Skyline",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_oregon_portland_00064.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_portland_00064.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | ZEN",
+    "title": "Lake Como — Hillside Village",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_italy_como_cerano-dintelvi_006.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_italy_como_cerano-dintelvi_006.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | ZEN",
+    "title": "Avalon — Coastal Architecture",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_catalina_avalon_00053.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_catalina_avalon_00053.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | MONUMENT | CINEMA",
+    "title": "Bixby Creek Bridge",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_big-sur_bixby_005.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_big-sur_bixby_005.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | MONUMENT",
+    "title": "Edinburgh — Salisbury Crags",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_uk_edinburgh_arthursseat_010.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_uk_edinburgh_arthursseat_010.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | CINEMA",
+    "title": "London — Hampstead Heath",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_uk_london_hampstead-heath_003.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_uk_london_hampstead-heath_003.4k-sdr.mov"
+  },
+  {
+    "location": "CINEMA | MONUMENT",
+    "title": "Pecos — Fog on the Desert",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_texas_pecos_foggy-landscape_00018.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_texas_pecos_foggy-landscape_00018.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | CINEMA",
+    "title": "Montgomery — Morning Mist",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_alabama_montgomery_countryside_00007.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_alabama_montgomery_countryside_00007.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | CINEMA",
+    "title": "Sierra Mar — Sunrise",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_vineyard_sierra-mar_sunrise_110.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_vineyard_sierra-mar_sunrise_110.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | FORM",
+    "title": "Santa Barbara — Pier at Dusk",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_santa-barbara_050.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_santa-barbara_050.4k-sdr.mov"
+  },
+  {
+    "location": "MONUMENT | CINEMA",
+    "title": "Oregon — Coastal Sea Stacks",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_oregon_lone-ranch-beach_00015.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_lone-ranch-beach_00015.4k-sdr.mov"
   }
 ]
