@@ -28,18 +28,8 @@ Creators: Joshua Michaels & Hal Bergman. Source: https://github.com/AerialScreen
 - Santa Barbara — Pier at Dusk — ZEN | FORM
 - Oregon — Coastal Sea Stacks — MONUMENT | CINEMA
 
-## Core Motion — original procedural video loops
 
-Source: https://github.com/brevityA/CoreBuildsApps/blob/main/Motion/live-feed.json . Credit: Core Builds. Original Core Builds artwork and code are covered by the repository MIT license: https://github.com/brevityA/CoreBuildsApps/blob/main/LICENSE . Only direct MP4 references are included; no thumbnails, source video copies or space-category entries. Cinema tags refer to cinema-inspired procedural motion, not actual film clips.
-
-- Core Motion — Fogbanks — GALLERY | NOIR
-- Core Motion — Embers — GALLERY | NOIR
-- Core Motion — Drift Field — GALLERY | ZEN
-- Core Motion — Marquee Lights — GALLERY | CINEMA
-- Core Motion — Velvet Curtain — GALLERY | CINEMA
-- Core Motion — Projector Beam — GALLERY | CINEMA
-- Core Motion — Neon Lounge — GALLERY | NOIR
-- Core Motion — Aisle Lights — GALLERY | CINEMA
+Core Motion procedural animations removed from all active feeds at user's request.
 
 ## Lucid Live Wallpaper — licensed 4K terrestrial selection
 
