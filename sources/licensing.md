@@ -51,3 +51,14 @@ Catalogue: https://github.com/jedbrnth-eng/lucid-live-wallpaper/blob/main/catalo
 - **Falkirk Wheel — Moving Architecture** — Falkirk Wheel Timelapse, Scotland - Diliff by Diliff, CC BY-SA 3.0, via Wikimedia Commons; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); [original source](https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse,_Scotland_-_Diliff.webm); 4096×2304; 10.4s.
 - **Mam Tor — Cloud Inversion** — Hyperlapse of cloud inversion at Mam Tor, Peak District National Park, England, United Kingdom by Mohammad Usaid Abbasi, CC BY 3.0, via Wikimedia Commons; [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); [original source](https://commons.wikimedia.org/wiki/File:Hyperlapse_of_cloud_inversion_at_Mam_Tor,_Peak_District_National_Park,_England,_United_Kingdom.webm); 3840×2160; 34.7s.
 - **Iceland — Litli-Hrútur Eruption** — 007 Volcano eruption of Litli-Hrútur in Iceland in 2023 Video by Giles Laurent by Giles Laurent, CC BY-SA 4.0, via Wikimedia Commons; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [original source](https://commons.wikimedia.org/wiki/File:007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm); 3840×2160; 23.8s.
+
+## Duration review
+
+Removed from all active feeds because catalogue duration is below 60 seconds (source credits retained above for historical traceability):
+- Lake Miyagase — Japan: 31 seconds.
+- Koayu River — Summer: 16 seconds.
+- Aokigahara Forest: 47.5 seconds.
+- Falkirk Wheel — Moving Architecture: 10.4 seconds.
+- Mam Tor — Cloud Inversion: 34.7 seconds.
+- Iceland — Litli-Hrútur Eruption: 23.8 seconds.
+Existing Aerial Community and original Japanese entries have no duration in the retrieved catalogues; their duration remains unverified.
