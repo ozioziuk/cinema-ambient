@@ -296,16 +296,6 @@
       }
     },
     {
-      "id": "cinema-ocean-30",
-      "accessibilityLabel": "OCEAN | CINEMA",
-      "title": "Oregon — Ocean Odyssey",
-      "type": "aerial",
-      "url-4K-SDR": "https://upload.wikimedia.org/wikipedia/commons/4/40/Oregon_Coast_Odyssey-_FPV_Drone_Captures_Stunning_Ocean_Views.webm",
-      "pointsOfInterest": {
-        "0": "Oregon — Ocean Odyssey — EagleView 🦅 / Wikimedia Commons"
-      }
-    },
-    {
       "id": "cinema-ocean-31",
       "accessibilityLabel": "OCEAN | ZEN",
       "title": "Madeira — Underwater Reserve",
